@@ -6,3 +6,5 @@ git log -> mostra todo o histórico de commits
 git diff nome arquivo -> mostra a diferença em relação ao último versionamento
 git reset nome arquivo -> muda o arquivo de staged para unstaged
 git checkout -b nome_nova_branch -> cria e seta uma nova branch (ramificação)
+git branch -> mostra quais branches existem
+git branch -D -> deleta a branch (obs.: não podemos estar na branch para a  deletarmos)
