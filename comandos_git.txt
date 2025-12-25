@@ -3,3 +3,5 @@ git status -> mostra o status do trabalho
 git add nome_arquivo -> adiciona arquivo para ser comitado 
 git commit -m "msg" -> faz commit do que estava para ser comitado
 git log -> mostra todo o histórico de commits
+git diff nome arquivo -> mostra a diferença em relação ao último versionamento
+git reset nome arquivo -> muda o arquivo de staged para unstaged
