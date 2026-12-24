@@ -1,2 +1,2 @@
-\# Curso Git - Github
+# Curso Git - Github
 
